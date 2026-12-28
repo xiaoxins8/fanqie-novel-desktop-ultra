@@ -1,55 +1,35 @@
-# 🍅 番茄小说 Ultra 电脑版
+# 番茄小说 Ultra 电脑版
 
-> **二次开发声明**：本项目基于原作者仓库 [HYGH-MAX/fanqie-novel-desktop](https://github.com/HYGH-MAX/fanqie-novel-desktop) 二次开发（原项目采用 MIT License，本仓库保留原 LICENSE 版权信息）。
+在 [HYGH-MAX/fanqie-novel-desktop](https://github.com/HYGH-MAX/fanqie-novel-desktop) 基础上二次开发的 Windows 桌面版，原项目为 MIT 协议。
 
-## 🖼️ 界面预览
+![界面预览](https://github.com/xiaoxins8/fanqie-novel-desktop-ultra/raw/main/screenshot.png)
 
-![番茄小说 Ultra 界面预览](https://github.com/xiaoxins8/fanqie-novel-desktop-ultra/raw/main/screenshot.png)
+## 下载
 
-## 📥 下载
+只发成品安装包，源码不在这里。
 
-推荐直接在 **Releases** 页面下载成品附件（点击即可下载完整 exe）：
+最新版：https://github.com/xiaoxins8/fanqie-novel-desktop-ultra/releases/latest
 
-👉 **[前往 Releases 下载最新版](https://github.com/xiaoxins8/fanqie-novel-desktop-ultra/releases)**
+当前为 v1.3.8，Windows 10/11 64 位。双击安装即可，装好后自动生成桌面快捷方式。未签名，首次运行如果弹 Windows 提示，点“更多信息 → 仍要运行”。
 
-- 当前版本：**v1.3.3**（Windows 10 / 11 64 位正式安装版，支持自定义安装路径、自动创建桌面快捷方式，约 116 MB）
-- 文件：`fanqie-novel-desktop-ultra-setup-1.3.3.exe`
-- 仓库根目录也存放了最新版安装包（Git LFS），下载请点进文件页后点 **Download**，或用 `git lfs clone` 克隆。
-- 建议核对 `SHA256SUMS.txt` 中的哈希。
+登录、书架、阅读进度都走番茄官网账号，数据存在本机，设置里可以改数据目录。
 
-使用提示：
+## 主要功能
 
-- 双击安装包按向导安装即可（可自由选择安装目录，自动创建桌面与开始菜单快捷方式）；首次运行若出现「Windows 已保护你的电脑」，点 **更多信息 → 仍要运行**（未签名属正常现象）。
-- 安装目录与数据目录相互独立（默认数据在系统用户目录的 `fanqie-novel-desktop` 文件夹），可在「设置 → 数据目录」中更换位置（可选自动迁移旧数据）；卸载时可勾选是否清除用户数据。
-- 内容与账号数据来自番茄小说官网；登录、书架、进度同步均走官方账号体系。
+- 目录面板：方形大面板、1~4 列宫格切换、搜索章节、完整显示章节名、长目录懒加载，展开/收起带缩放动画
+- 宽度 60%~250%、字号 16~40 可调，带数值气泡
+- 无限滚动：读完自动接下一章，不用翻页
+- 段评：看段评、发段评、回复、删除自己的评论，选中文字可直接写段评
+- 记住精确阅读位置，下次打开回到原处
+- 标题栏显示章节名和进度，支持上一章/下一章、全屏、护眼模式
+- 左侧导航、搜索框、账号菜单与退出登录
 
-## ✨ 相比原版的新增功能
+## 说明
 
-- **段评功能**：段落气泡计数、段评面板（滚动到底自动加载，每页 20 条）、发表段评与回复、表情与评论图片查看放大、我的评论即时置顶显示。
-- **段评/回复删除**：支持删除自己发表的段评与回复（二次确认，同步减少气泡计数，支持跨设备识别本人评论）。
-- **选中片段写段评**：选中任意文字（支持跨段）一键写段评并自动带引用，引用无乱码。
-- **无限滚动阅读（正式版重写）**：走官方正文接口原地向下拼接下一章，URL 不变、位置不跳、标题栏跟随视线识别当前章节，锁章自动停并给出提示；内置滑动窗口内存控制，超阈值远章自动释放为等高占位、滚回自动恢复，支持百章/千章连续阅读（可在设置中开关）。
-- **精确阅读位置记忆**：读到哪里自动保存到哪里（精确到段落，仅存本机不上传），再次进入同一章自动回到原段落；冷启动默认进入首页。
-- **段评面板交互优化**：再次点气泡或点空白处关闭面板，Enter 快捷发送（Shift+Enter 换行，兼容中文输入法），面板自动放在气泡旁合适位置且支持按住标题栏拖动（带一键回到气泡旁）。
-- **阅读控制移入窗口标题栏**：显示完整章节名、阅读进度、返回书籍详情、上一章/下一章，隐藏官网原顶栏且切换不闪屏。
-- **左侧导航侧边栏**：☰ 弹出抽屉（首页、书库、书架、原创榜、作家专区、版权专区），带弹出动画、防误拖拽与平滑路由跳转。
-- **内置搜索框**：标题栏（非阅读页）与侧边栏顶部均带搜索框，输入书名/作者回车即可搜书。
-- **账号菜单与退出登录**：右上角独立登录/注册入口；登录后显示头像昵称，点击头像弹出账号菜单支持一键退出登录。
-- **护眼模式与解锁复制**：全站护眼（切页保持）、阅读页正文解锁选择复制。
-- **字号与版心宽度自定义**：字号上限提升至 40，新增与字号同款的宽度滑块（拖动防抖动）。
-- **加载与窗口体验优化**：页面加载动画提示、隐藏官网广告弹窗干扰、缩放随窗口大小自适应防裁切、数据目录自定义与重启提示、软件标题 Ultra 标识。
-- **F10 / F11 全屏切换**、置顶修复、最近阅读下拉面板（带弹出/收起动画）。
+- 番茄网页版未登录时后面的章节会锁，先登录账号再用无限滚动。
+- 软件只是套壳和界面增强，正文和账号都来自 fanqienovel.com。
 
-## ✅ 实测数据
+## 致谢
 
-- **真实书目连滚（《惊鸿》全 4502 章目录，已登录账号）**：50 秒连续向下拼接 124 章（共 125 章），与官方目录顺序 **100% 一致**（零缺章、零重章、零乱序、零重叠），URL 保持不变；抽查 17 个已释放远章滚回恢复，全部准确还原对应章节正文。
-- **千章压力测试（1,001 章等长正文）**：连续滚动至第 1,000 章，页面常驻真实排版正文峰值始终只有 **9~10 章**，其余约 990 章为轻量等高占位，整页 DOM 元素仅约 **2,439 个**；JS 堆内存稳定在 **22~47 MB** 区间波动，不随章数线性增长；随机抽取 20 个跨千章远章恢复校验 **20/20 全部通过**。
-- 小提示：番茄网页版未登录账号时第 11 章起会锁定正文（仅给少量试看），建议先在右上角登录番茄账号后再开启无限滚动阅读全文。
-
-## 参考与致谢
-
-- 原版项目：[HYGH-MAX/fanqie-novel-desktop](https://github.com/HYGH-MAX/fanqie-novel-desktop)
-- 段评 / 评论协议参考：[waylon1662/fanqie-reader](https://github.com/waylon1662/fanqie-reader)、[hesan1232/fanqie.koplugin](https://github.com/hesan1232/fanqie.koplugin)、[POf-L/Fanqie-novel-Downloader](https://github.com/POf-L/Fanqie-novel-Downloader)、[naiyQAQ/fanqie-assistant](https://github.com/naiyQAQ/fanqie-assistant)
-- 桌面框架：[Electron](https://www.electronjs.org/)
-
-感谢以上项目的开源分享。
+- 原版：[HYGH-MAX/fanqie-novel-desktop](https://github.com/HYGH-MAX/fanqie-novel-desktop)
+- 段评协议参考：[waylon1662/fanqie-reader](https://github.com/waylon1662/fanqie-reader)、[hesan1232/fanqie.koplugin](https://github.com/hesan1232/fanqie.koplugin)、[POf-L/Fanqie-novel-Downloader](https://github.com/POf-L/Fanqie-novel-Downloader)、[naiyQAQ/fanqie-assistant](https://github.com/naiyQAQ/fanqie-assistant)
