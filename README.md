@@ -10,7 +10,7 @@
 
 最新版：https://github.com/xiaoxins8/fanqie-novel-desktop-ultra/releases/latest
 
-当前为 v1.3.8，Windows 10/11 64 位。双击安装即可，装好后自动生成桌面快捷方式。未签名，首次运行如果弹 Windows 提示，点“更多信息 → 仍要运行”。
+当前为 v1.3.9，Windows 10/11 64 位。双击安装即可，装好后自动生成桌面快捷方式。未签名，首次运行如果弹 Windows 提示，点“更多信息 → 仍要运行”。
 
 登录、书架、阅读进度都走番茄官网账号，数据存在本机，设置里可以改数据目录。
 
